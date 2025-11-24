@@ -1,80 +1,225 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Mishra Automotive</title>
-  <style>
-    body {
-      background-color: #000;
-      color: #fff;
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-    }
-    header {
-      text-align: center;
-      padding: 40px 20px;
-      background-color: #111;
-    }
-    h1 {
-      font-size: 3em;
-      margin: 0;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-    }
-    p.tagline {
-      font-size: 1.5em;
-      margin-top: 10px;
-      color: #ccc;
-    }
-    .gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
-      padding: 40px;
-    }
-    .gallery img {
-      width: 100%;
-      border: 3px solid #444;
-      border-radius: 8px;
-      transition: transform 0.3s, border-color 0.3s;
-    }
-    .gallery img:hover {
-      transform: scale(1.05);
-      border-color: #fff;
-    }
-    footer {
-      text-align: center;
-      padding: 20px;
-      background-color: #111;
-      font-size: 0.9em;
-      color: #888;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Year Party 2026</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #fafafa;
+        }
+
+        .navbar-brand {
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .event-card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .invite-img {
+            width: 100%;
+            border-radius: 15px;
+            object-fit: cover;
+        }
+
+        .about-img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #111;
+            padding: 20px 0;
+            color: #fff;
+        }
+    </style>
 </head>
+
 <body>
 
-  <header>
-    <h1>Mishra Automotive</h1>
-    <p class="tagline">Fuel Your Passion. Drive the Difference.</p>
-  </header>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">NY Party 2026</a>
 
-  <section class="gallery">
-    <img src="https://images.autox.com/uploads/2024/07/Land-Rover-Defender-110.jpg" alt="Car 1">
-    <img src="https://cdn.wallpapersafari.com/90/37/iQ0YTj.jpg" alt="Car 2">
-    <img src="https://vehicle-images.dealerinspire.com/8c09-110012062/thumbnails/large/W1KRJ8CB0SF005284/e1ffc8a2f78918557534c6d27acbacf6.jpg" alt="Car 3">
-    <img src="https://imgd.aeplcdn.com/664x374/n/cw/ec/37640/endeavour-exterior-right-side-view-2.jpeg?q=80" alt="Car 4">
-    <img src="https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2024/12/lamborghini_revuelto_by_mansory_23.jpg" alt="Car 5">
-    <img src="https://hips.hearstapps.com/hmg-prod/images/2024-rolls-royce-spectre-183-671fa78bc29e8.jpg?crop=0.551xw:0.412xh;0.228xw,0.424xh&resize=1200:*" alt="Car 6">
-    <img src="https://cdn.motor1.com/images/mgl/RPrgg/s3/bmw-m4-competition-kith-design-study-edition-lead-image.jpg" alt="Car 7">
-    <img src="https://hips.hearstapps.com/hmg-prod/images/2026-bugatti-tourbillon-104-66709d54aa287.jpg?crop=0.819xw:0.692xh;0.0994xw,0.185xh&resize=1200:*" alt="Car 8">
-    <img src="https://www.topgear.com/sites/default/files/2023/11/RR_EVQ_24MY_DYNAMIC_HSE_210623_03.jpg" alt="Car 9">
-    <img src="https://storage.googleapis.com/trinityrental-e51d5.appspot.com/cadillac_escalade_luxary_937c898434/cadillac_escalade_luxary_937c898434.jpg" alt="Car 10">
-  </section>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-  <footer>
-    &copy; 2025 Mishra Automotive. Built for Car Enthusiasts.
-  </footer>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#invite">Invitation</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#events">Highlights</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CAROUSEL -->
+    <div id="home" class="container mt-4">
+        <div id="partyCarousel" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="https://lh3.googleusercontent.com/pBB9xvwdFv4NuTKSbrD2JVo6DypPx9rHHbsz-D5hkSK5R0frGXaYaeR1rxyD-NiEiIwi-aPV58sY6gW_etS2x0lFFE3ifvgiRah0o2ix=h450-rw" class="d-block w-100" alt="New Year">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images5.alphacoders.com/667/thumb-1920-667159.jpg" class="d-block w-100" alt="Celebration">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1639501252219-130096b7b904?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bmV3JTIweWVhciUyMHdhbGxwYXBlcnxlbnwwfHwwfHx8MA%3D%3D" class="d-block w-100" alt="Party Night">
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#partyCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#partyCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </div>
+
+    <!-- INVITATION SECTION -->
+    <div id="invite" class="container my-5">
+        <h2 class="text-center mb-4">You're Invited!</h2>
+
+        <div class="row align-items-center">
+            
+            <div class="col-md-6">
+                <img src="https://media.craftyartapp.com/uploadedFiles/thumb_file/211f2d92241899a692d3d82cccd7d7cb9eed9cdf1728028806.jpg" class="invite-img" alt="Invitation Image">
+            </div>
+
+            <div class="col-md-6">
+                <h3>New Year Party 2026</h3>
+                <p style="font-size: 17px;">
+                    Get ready for an unforgettable night filled with music, dance, food, and celebration!
+                    We invite you to join us as we welcome **2025** with joy and excitement.
+                </p>
+
+                <p>
+                    <strong>📅 Date:</strong> 31 December 2024  
+                    <br>
+                    <strong>⏰ Time:</strong> 8:00 PM Onwards  
+                    <br>
+                    <strong>📍 Venue:</strong> YOUR VENUE NAME  
+                </p>
+
+                <a href="#" class="btn btn-primary">RSVP Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HIGHLIGHTS / CARDS -->
+    <div id="events" class="container my-5">
+        <h2 class="text-center mb-4">Event Highlights</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card event-card">
+                    <img src="https://images.template.net/266596/New-Year-Invitation-Template-edit-online.png" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Live DJ</h5>
+                        <p class="card-text">Non-stop music all night with special countdown tracks.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card event-card">
+                    <img src="https://img.freepik.com/free-vector/elegant-new-years-eve-menu-design-with-hanging-baubles-bokeh-lights-background_1048-19759.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Food & Drinks</h5>
+                        <p class="card-text">Unlimited snacks, beverages and a special New Year menu.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card event-card">
+                    <img src="https://ttcweb.s3.eu-west-2.amazonaws.com/live/inline-images/london-new-years-eve-fireworks.jpg" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">Fireworks</h5>
+                        <p class="card-text">Midnight fireworks to welcome 2026 in style.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <div id="about" class="container my-5">
+        <h2 class="text-center mb-4">About The Party</h2>
+
+        <div class="row align-items-center">
+            
+            <div class="col-md-6">
+                <img src="https://www.shutterstock.com/image-vector/2025-new-year-champagne-glass-260nw-2547142019.jpg class="about-img" alt="">
+            </div>
+
+            <div class="col-md-6">
+                <h3>Celebrate The Night</h3>
+                <p style="font-size: 17px;">
+                    The New Year Party 2026 combines music, celebration, lights, food,
+                    and unforgettable vibes. Bring your friends, family, and celebrate
+                    the beginning of a brand new year with joy, positivity and energy!
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CONTACT FORM -->
+    <div id="contact" class="container my-5">
+        <h2 class="text-center mb-4">Contact Us</h2>
+
+        <form class="w-75 mx-auto">
+
+            <div class="mb-3">
+                <label class="form-label">Your Name</label>
+                <input type="text" class="form-control">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Message</label>
+                <textarea rows="4" class="form-control"></textarea>
+            </div>
+
+            <button class="btn btn-primary w-100">Submit</button>
+
+        </form>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="text-center">
+        <p>© 2026 New Year Party. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
